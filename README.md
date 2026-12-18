@@ -1,5 +1,7 @@
 # Arrive and Survive: Scaling Safe Goal-Conditioned Policy Learning from One-Bit Failure Signals
 
+**Update:** *This paper was accepted by ICLR 2027, we will update the source-code to the camera-ready version before 1st Mar. 2027.*
+
 Official JAX/Brax implementation of **Safe-CRL**, a survival-aware extension of
 Scaling-CRL for goal-conditioned reinforcement learning with one-bit failure
 signals.
